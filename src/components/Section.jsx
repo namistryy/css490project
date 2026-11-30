@@ -66,7 +66,12 @@ export default function Section({ id, title, subsections = [], children }) {
   }, [])
 
   return (
-    <section id={id} ref={sectionRef} className="section" aria-labelledby={`${id}-heading`}>
+    <section
+      id={id}
+      ref={sectionRef}
+      className={`section${children ? '' : ' is-empty'}`}
+      aria-labelledby={`${id}-heading`}
+    >
       <div className="section-heading">
         <div className="section-heading-inner">
           <h2 id={`${id}-heading`} ref={headingRef}>{title}</h2>

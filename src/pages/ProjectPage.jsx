@@ -1,6 +1,11 @@
 import Section from '../components/Section.jsx'
 import Introduction from '../sections/Introduction.jsx'
 import FlowTheory from '../sections/FlowTheory.jsx'
+import Motivation from '../sections/Motivation.jsx'
+import HiddenAdjustment from '../sections/HiddenAdjustment.jsx'
+import ExplicitSettings from '../sections/ExplicitSettings.jsx'
+import EmbeddedChoice from '../sections/EmbeddedChoice.jsx'
+import WhatEvidenceShows from '../sections/WhatEvidenceShows.jsx'
 
 // Sections in reading order. Add a Content component to fill a section.
 // An entry with `part` is a larger subtitle heading that groups the sections after it.
@@ -12,13 +17,13 @@ const SECTIONS = [
     subsections: ['The Flow Channel', 'The Conditions For Flow'],
     Content: FlowTheory,
   },
-  { id: 'motivation', title: 'Motivation' },
+  { id: 'motivation', title: 'Motivation', Content: Motivation },
   { part: 'Three Approaches to Dynamic Difficulty Adjustment', id: 'approaches' },
-  { id: 'hidden-adjustment', title: 'Hidden Adjustment' },
-  { id: 'explicit-settings', title: 'Explicit Settings' },
-  { id: 'embedded-choice', title: 'Embedded Choice' },
+  { id: 'hidden-adjustment', title: 'Hidden Adjustment', Content: HiddenAdjustment },
+  { id: 'explicit-settings', title: 'Explicit Settings', Content: ExplicitSettings },
+  { id: 'embedded-choice', title: 'Embedded Choice', Content: EmbeddedChoice },
   { part: 'Discussion', id: 'discussion' },
-  { id: 'what-evidence-shows', title: 'What Evidence Shows' },
+  { id: 'what-evidence-shows', title: 'What Evidence Shows', Content: WhatEvidenceShows },
   { id: 'trade-offs', title: 'Trade-offs' },
   { id: 'conclusions', title: 'Conclusions' },
 ]

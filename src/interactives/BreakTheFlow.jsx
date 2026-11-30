@@ -35,6 +35,15 @@ export default function BreakTheFlow() {
     setRunning(true)
   }
 
+  // Stop playing and clear the score, back to the Start screen.
+  const endGame = () => {
+    game.current = null
+    setHud({ hits: 0, misses: 0, progress: 0, completed: 0 })
+    setRunning(false)
+    const canvas = canvasRef.current
+    canvas?.getContext('2d').clearRect(0, 0, canvas.width, canvas.height)
+  }
+
   const canvasRef = useRef(null)
   const wrapRef = useRef(null)
   const onRef = useRef(on)
@@ -284,6 +293,9 @@ export default function BreakTheFlow() {
             <div className="btf-actions">
               <button type="button" onClick={restart}>
                 Restart game
+              </button>
+              <button type="button" onClick={endGame}>
+                End game
               </button>
             </div>
           )}
