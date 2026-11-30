@@ -27,7 +27,7 @@ export default function Introduction() {
         DDA can take several forms. The game can adjust difficulty on its own, without telling the
         player (Hunicke &amp; Chapman, 2004). It can give players explicit settings to change, such
         as the Assist Mode in <em>Celeste</em> (Game Developer Staff, 2018). Or it can build the
-        choice into the gameplay itself, as in Chen's (2007) game <em>flOw</em>. Each design
+        choice into the gameplay itself, as in Chen's game <em>fl0w</em> (Smeddinck et al., 2016). Each design
         affects more than the level of challenge. It also shapes how much control players feel
         they have, and perceived autonomy is closely tied to how much players enjoy a game (Ryan
         et al., 2006).
@@ -41,7 +41,7 @@ export default function Introduction() {
         but it did lower their sense of autonomy (Smeddinck et al., 2016). The paper first explains
         flow theory and its connection to player motivation. It then examines hidden,
         player-controlled, and embedded approaches in turn, compares the evidence on each, and
-        closes with the trade-offs designers face when choosing between them.
+        closes with the trade-offs designers face and the limits of that evidence.
       </p>
     </>
   )

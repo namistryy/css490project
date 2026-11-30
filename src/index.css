@@ -377,6 +377,12 @@ html, body {
 .section-body h3 + p { margin-top: 0; }
 .section-body > p + h3 { margin-top: 24px; }
 
+/* Bulleted lists in section text: same size and spacing as the paragraphs */
+.section-list { margin: 0; padding-left: 1.5em; line-height: 2; }
+.section-list li { padding-left: 0.25em; }
+.section-list li + li { margin-top: 8px; }
+.section-list strong { font-weight: 600; }
+
 /* ---------- Interactive frame ---------- */
 .interactive {
   margin: 32px 0;

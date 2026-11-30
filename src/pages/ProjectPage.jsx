@@ -6,6 +6,8 @@ import HiddenAdjustment from '../sections/HiddenAdjustment.jsx'
 import ExplicitSettings from '../sections/ExplicitSettings.jsx'
 import EmbeddedChoice from '../sections/EmbeddedChoice.jsx'
 import WhatEvidenceShows from '../sections/WhatEvidenceShows.jsx'
+import TradeOffs from '../sections/TradeOffs.jsx'
+import Conclusions from '../sections/Conclusions.jsx'
 
 // Sections in reading order. Add a Content component to fill a section.
 // An entry with `part` is a larger subtitle heading that groups the sections after it.
@@ -24,8 +26,8 @@ const SECTIONS = [
   { id: 'embedded-choice', title: 'Embedded Choice', Content: EmbeddedChoice },
   { part: 'Discussion', id: 'discussion' },
   { id: 'what-evidence-shows', title: 'What Evidence Shows', Content: WhatEvidenceShows },
-  { id: 'trade-offs', title: 'Trade-offs' },
-  { id: 'conclusions', title: 'Conclusions' },
+  { id: 'trade-offs', title: 'Trade-offs', Content: TradeOffs },
+  { id: 'conclusions', title: 'Conclusions', Content: Conclusions },
 ]
 
 export default function ProjectPage() {
