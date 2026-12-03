@@ -37,7 +37,8 @@ export default function FlowTheory() {
         Chen (2007) observes that "no two people experience the same thing the same way," and that
         a single, static difficulty curve "might keep the typical player in the Flow but will not
         be fun for the hardcore or even the novice player" (p. 33). This is the problem dynamic
-        difficulty adjustment tries to solve.
+        difficulty adjustment tries to solve, and why it's so subjective due to the unique ways
+        each condition is received by different kinds of players.
       </p>
 
       <h3 id="the-conditions-for-flow">The Conditions For Flow</h3>
