@@ -36,9 +36,9 @@ export default function Introduction() {
       <p>
         This paper asks how well these three approaches keep players in flow, and what design
         trade-offs each one creates. It argues that the central trade-off is control rather than
-        immersion. In the only study among these sources to compare all three approaches directly,
-        hiding difficulty adjustment did not make players more immersed or improve their enjoyment,
-        but it did lower their sense of autonomy (Smeddinck et al., 2016). The paper first explains
+        immersion. Smeddinck et al. (2016) tested all three approaches with the same players. When
+        the game changed the difficulty secretly, players did not feel more immersed and did not
+        enjoy it more. They did, however, feel less in control of their own experience. The paper first explains
         flow theory and its connection to player motivation. It then examines hidden,
         player-controlled, and embedded approaches in turn, compares the evidence on each, and
         closes with the trade-offs designers face and the limits of that evidence.
