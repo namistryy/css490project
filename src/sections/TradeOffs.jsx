@@ -3,26 +3,23 @@ import AiNote from '../components/AiNote.jsx'
 export default function TradeOffs() {
   return (
     <>
-      <p>Each approach gains something for the player and gives something else up.</p>
-
-      <ul className="section-list">
-        <li>
-          <strong>Control versus immersion:</strong> hidden adjustment keeps play uninterrupted but
-          gives players the least autonomy, while menus restore control but pause the game (Chen,
-          2007; Smeddinck et al., 2016).
-        </li>
-        <li>
-          <strong>Support versus earned mastery:</strong> help that makes the game easier can also
-          make success feel less earned (Game Developer Staff, 2018; Hunicke &amp; Chapman, 2004).
-        </li>
-        <li>
-          <strong>The effort of choosing:</strong> embedded choices keep players in the game but
-          take work to reach, raising effort and frustration (Smeddinck et al., 2016).
-        </li>
-      </ul>
+      <p>
+        Each approach gains something for the player and gives something else up. The first
+        trade-off is between control and immersion. Hidden adjustment keeps play uninterrupted, but
+        it gives players the least autonomy, while menus restore that control at the cost of pausing
+        the game (Chen, 2007; Smeddinck et al., 2016). The second is between support and earned
+        mastery. Help that makes a game easier can also make success feel less earned, which is why
+        Celeste recommends playing without Assist Mode the first time (Game Developer Staff, 2018).
+        Even hidden help carries a risk, since Hunicke and Chapman (2004) warn that interventions
+        players notice can disrupt their suspension of disbelief (p. 4). The third is the effort of choosing. Embedded choices keep players inside the game,
+        but they take work to reach, and in Smeddinck et al.'s (2016) second study they raised the
+        effort and frustration players reported. No approach avoids every cost, so the right choice
+        depends on which of these a designer is most willing to give up.
+      </p>
 
       <AiNote>
-        Using my outline, list the trade-offs between the three approaches as a one-line concept followed by one-sentence bullets.
+        Using my outline, list the trade-offs between the three approaches as a one-line concept
+        followed by one-sentence bullets, then rewrite them as a single paragraph.
       </AiNote>
     </>
   )

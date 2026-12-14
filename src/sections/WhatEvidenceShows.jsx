@@ -4,8 +4,10 @@ export default function WhatEvidenceShows() {
   return (
     <>
       <p>
-        Smeddinck et al. (2016) offer the only experiment among these sources that compares all
-        three approaches directly. In two studies, players tried menu-based, embedded, and
+        Each approach makes a different promise: hidden adjustment protects immersion, explicit
+        settings hand players control, and embedded choice tries to offer both. Whether players
+        actually feel these differences is a question for experiment, and Smeddinck et al. (2016)
+        put it to the test by having the same players try all three. In two studies, players tried menu-based, embedded, and
         automatic difficulty adjustment, first in the casual game THYFTHYF and then in Chen's
         <i> fl0w</i>. Of the motivation and experience measures, only autonomy changed. In Study 1, embedded choice produced
         significantly more autonomy than automatic adjustment (p. 5600), and in Study 2 the menu

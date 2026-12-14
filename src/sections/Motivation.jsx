@@ -23,7 +23,7 @@ export default function Motivation() {
         "to be enhanced by game designs that provide considerable flexibility over movement and
         strategies, choice over tasks and goals, and those where rewards are structured so as to
         provide feedback rather than to control the player's behavior" (p. 349). The last point is
-        easy to overlook. A reward that tells players how well they are doing supports autonomy,
+        easy to overlook: a reward that tells players how well they are doing supports autonomy,
         while a reward used to push players toward one particular way of playing works against
         it. Ryan et al. (2006) explain that "when one feels controlled either in pursuing an
         activity or in how one accomplishes it, one's sense of autonomy is diminished and
@@ -60,8 +60,8 @@ export default function Motivation() {
         difficulty adjustment is designed to maintain. Autonomy corresponds to the player's sense
         of control, which difficulty adjustment can weaken if changes are made without the
         player's knowledge or input. As a result, an approach to difficulty can succeed on one
-        need while failing on the other. The rest of this paper judges each approach on both
-        criteria: whether it supports competence by keeping challenge matched to skill, and
+        need while failing on the other. Each of the three approaches that follow is therefore
+        judged on two criteria: whether it supports competence by keeping challenge matched to skill, and
         whether it preserves autonomy by leaving the player with a sense of choice and control.
       </p>
 

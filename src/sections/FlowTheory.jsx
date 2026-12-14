@@ -39,7 +39,9 @@ export default function FlowTheory() {
         a single, static difficulty curve "might keep the typical player in the Flow but will not
         be fun for the hardcore or even the novice player" (p. 33). This is the problem dynamic
         difficulty adjustment tries to solve, and why it's so subjective due to the unique ways
-        each condition is received by different kinds of players.
+        each condition is received by different kinds of players. Put simply, there are numerous
+        moving parts to account for: anxiety, flow, and boredom, as well as the added layer of
+        unique player profiles.
       </p>
 
       <AiNote>
@@ -57,15 +59,21 @@ export default function FlowTheory() {
         feedback, match of challenges and skills, action and awareness merge, concentration on the
         task at hand, sense of potential and control, loss of self-consciousness, sense of time
         altered" (p. 5596). Chen (2007) identifies the same eight components, while noting that
-        "not all of them are needed" for an activity to produce flow (p. 32).
+        "not all of them are needed" for an activity to produce flow (p. 32). This makes sense
+        because the components a game relies on most depend on the type of game. A first-person
+        shooter (FPS) or e-sports game leans heavily on immediate feedback and a tight match between
+        challenge and skill, since every shot hits or misses in a split second. A story-oriented
+        role-playing game still has goals and feedback, but they unfold over hours, so it relies
+        more on concentration, loss of self-consciousness, and an altered sense of time as players
+        lose themselves in the world.
       </p>
 
       <p>
-        Games are well suited to meeting these conditions. According to Chen (2007), most video
-        games "deliver instantaneous, accessible sensory feedback and offer clear goals the player
-        accomplishes through the mastery of specific gameplay skills" (p. 32). When one of these
-        conditions is removed, however, the experience can fall apart even if the difficulty is
-        well tuned.
+        Games are generally well suited to meeting these conditions. According to Chen (2007), most
+        video games "deliver instantaneous, accessible sensory feedback and offer clear goals the
+        player accomplishes through the mastery of specific gameplay skills" (p. 32). When a
+        condition that a game depends on is removed, however, the experience can fall apart even if
+        the difficulty is well tuned.
       </p>
 
       <BreakTheFlow />
@@ -75,7 +83,7 @@ export default function FlowTheory() {
         the match between challenge and skill. Goals, feedback, and concentration depend on the
         rest of the game's design. The way difficulty is adjusted can also work against the other
         conditions. Chen (2007) warns that asking players to make frequent choices can interrupt
-        gameplay, and that this would "confound the fundamental components of Flow—a sense of
+        gameplay, and that this would "confound the fundamental components of Flow - a sense of
         control and concentration on the task at hand" (p. 33). Each approach to DDA therefore has
         to be judged on two questions: whether it keeps challenge matched to skill, and whether it
         does so without disrupting the player's sense of control and concentration.
