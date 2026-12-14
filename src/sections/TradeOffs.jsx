@@ -1,3 +1,4 @@
+import AiNote from '../components/AiNote.jsx'
 // DRAFT: written with AI assistance. Revise in your own words, or list it in the AI footnotes.
 export default function TradeOffs() {
   return (
@@ -19,6 +20,10 @@ export default function TradeOffs() {
           take work to reach, raising effort and frustration (Smeddinck et al., 2016).
         </li>
       </ul>
+
+      <AiNote>
+        Using my outline, list the trade-offs between the three approaches as a one-line concept followed by one-sentence bullets.
+      </AiNote>
     </>
   )
 }

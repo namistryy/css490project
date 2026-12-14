@@ -383,6 +383,18 @@ html, body {
 .section-list li + li { margin-top: 8px; }
 .section-list strong { font-weight: 600; }
 
+/* AI-use footnote under a section */
+.section-body p.ai-note {
+  margin-top: 24px;
+  padding-top: 10px;
+  border-top: 1px solid #262626;
+  font-size: 12px;
+  line-height: 1.6;
+  text-indent: 0;
+  color: var(--muted);
+}
+.ai-note-label { font-weight: 600; }
+
 /* ---------- Interactive frame ---------- */
 .interactive {
   margin: 32px 0;

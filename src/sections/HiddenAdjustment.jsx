@@ -1,3 +1,4 @@
+import AiNote from '../components/AiNote.jsx'
 import HamletWatching from '../interactives/HamletWatching.jsx'
 
 // DRAFT: written with AI assistance. Revise in your own words, or list it in the AI footnotes.
@@ -20,6 +21,10 @@ export default function HiddenAdjustment() {
       </p>
 
       <HamletWatching />
+
+      <AiNote>
+        Using my outline, write one paragraph on hidden, system-driven adjustment (Hunicke &amp; Chapman, 2004, pp. 2–5) and build a ‘Hamlet is watching’ game demo with comfort and discomfort zone policies and reactive or proactive adjustment, revealing every hidden change after the round.
+      </AiNote>
     </>
   )
 }

@@ -1,3 +1,4 @@
+import AiNote from '../components/AiNote.jsx'
 import AssistMode from '../interactives/AssistMode.jsx'
 
 // DRAFT: written with AI assistance. Revise in your own words, or list it in the AI footnotes.
@@ -18,6 +19,10 @@ export default function ExplicitSettings() {
       </p>
 
       <AssistMode />
+
+      <AiNote>
+        Using my outline, write one paragraph on explicit, player-controlled adjustment (Smeddinck et al., 2016, p. 5597; Game Developer Staff, 2018) and build an ‘Assist Mode’ game demo modeled on Celeste’s assist options.
+      </AiNote>
     </>
   )
 }

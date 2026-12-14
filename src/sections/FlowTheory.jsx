@@ -1,5 +1,6 @@
 import FlowChannel from '../interactives/FlowChannel.jsx'
 import BreakTheFlow from '../interactives/BreakTheFlow.jsx'
+import AiNote from '../components/AiNote.jsx'
 
 // DRAFT: written with AI assistance. Revise in your own words, or list it in the AI footnotes.
 export default function FlowTheory() {
@@ -41,6 +42,13 @@ export default function FlowTheory() {
         each condition is received by different kinds of players.
       </p>
 
+      <AiNote>
+        Using my outline, write The Flow Channel subsection: challenge must match skill, with too
+        much producing anxiety and too little producing boredom (Chen, 2007; Hunicke &amp; Chapman,
+        2004, p. 2; Smeddinck et al., 2016, p. 5596). Build a ‘Find the flow channel’ interactive
+        with challenge and skill sliders and a fixed-difficulty versus DDA replay.
+      </AiNote>
+
       <h3 id="the-conditions-for-flow">The Conditions For Flow</h3>
 
       <p>
@@ -72,6 +80,13 @@ export default function FlowTheory() {
         to be judged on two questions: whether it keeps challenge matched to skill, and whether it
         does so without disrupting the player's sense of control and concentration.
       </p>
+
+      <AiNote>
+        Using my outline, write The Conditions For Flow subsection: balance is not the only
+        condition, since Smeddinck et al. (2016, p. 5596) also list clear goals, immediate feedback,
+        concentration and a sense of control. Build a ‘Break the flow’ interactive where the reader
+        switches individual conditions off.
+      </AiNote>
     </>
   )
 }

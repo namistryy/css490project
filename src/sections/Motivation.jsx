@@ -1,3 +1,4 @@
+import AiNote from '../components/AiNote.jsx'
 // DRAFT: written with AI assistance. Revise in your own words, or list it in the AI footnotes.
 export default function Motivation() {
   return (
@@ -63,6 +64,10 @@ export default function Motivation() {
         criteria: whether it supports competence by keeping challenge matched to skill, and
         whether it preserves autonomy by leaving the player with a sense of choice and control.
       </p>
+
+      <AiNote>
+        Using my outline, draft the Motivation section connecting self-determination theory (autonomy and competence) to difficulty adjustment, citing Ryan et al. (2006, pp. 349, 361) and Smeddinck et al. (2016, p. 5597).
+      </AiNote>
     </>
   )
 }

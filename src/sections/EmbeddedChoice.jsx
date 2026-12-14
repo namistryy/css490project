@@ -1,3 +1,4 @@
+import AiNote from '../components/AiNote.jsx'
 import EatToChoose from '../interactives/EatToChoose.jsx'
 
 // DRAFT: written with AI assistance. Revise in your own words, or list it in the AI footnotes.
@@ -20,6 +21,10 @@ export default function EmbeddedChoice() {
       </p>
 
       <EatToChoose />
+
+      <AiNote>
+        Using my outline, write one paragraph on embedded, player-driven choice (Chen, 2007, pp. 33–34; Smeddinck et al., 2016; Venturelli, 2016) and build an ‘Eat to choose’ game demo where eating orbs makes the game easier or harder.
+      </AiNote>
     </>
   )
 }

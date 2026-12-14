@@ -1,3 +1,4 @@
+import AiNote from '../components/AiNote.jsx'
 // DRAFT: written with AI assistance. Revise in your own words, or list it in the AI footnotes.
 export default function WhatEvidenceShows() {
   return (
@@ -17,6 +18,10 @@ export default function WhatEvidenceShows() {
         available once per game round in study 1" (p. 5604). In other words, how often a choice is
         offered, and how much work it takes, may matter as much as where it appears.
       </p>
+
+      <AiNote>
+        Using my outline, summarize the autonomy, enjoyment and immersion results comparing all three approaches in Smeddinck et al. (2016), Tables 1 and 3.
+      </AiNote>
     </>
   )
 }
